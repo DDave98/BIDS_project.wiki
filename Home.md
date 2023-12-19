@@ -9,7 +9,11 @@ Welcome to the BIDS_project wiki!\
 ## SQL
 [EMA](https://github.com/DDave98/BIDS_project/wiki/Query-EMA-SQL)
 \
+[DQ Check](https://github.com/DDave98/BIDS_project/wiki/DQ-Check)
+\
 [Materialized View Overall](https://github.com/DDave98/BIDS_project/wiki/Query-Materialized-View-Overall)
+\
+[Correlation](https://github.com/DDave98/BIDS_project/wiki/Query-Correlation)
 
 ## Others
 
