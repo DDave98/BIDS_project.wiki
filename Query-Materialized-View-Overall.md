@@ -1,0 +1,2 @@
+This query creates materialized view combining stock, sector, date, ticker information for Looker Studio Visualization.
+[Overall View](https://github.com/DDave98/BIDS_project/blob/main/SQL/VIEW_OVERALL.sql)
