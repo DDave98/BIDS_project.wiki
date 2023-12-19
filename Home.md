@@ -9,7 +9,7 @@ Welcome to the BIDS_project wiki!\
 ## SQL
 [EMA](https://github.com/DDave98/BIDS_project/wiki/Query-EMA-SQL)
 \
-[Materialized-View-Overall](https://github.com/DDave98/BIDS_project/wiki/Query-Materialized-View-Overall)
+[Materialized View Overall](https://github.com/DDave98/BIDS_project/wiki/Query-Materialized-View-Overall)
 
 ## Others
 
