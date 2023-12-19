@@ -6,6 +6,9 @@ Welcome to the BIDS_project wiki!\
 \
 [Create Dates](https://github.com/DDave98/BIDS_project/wiki/Create-Dates)
 
+## SQL
+[EMA](https://github.com/DDave98/BIDS_project/wiki/Query-EMA-SQL)
+
 ## Others
 
 [Visualization](https://github.com/DDave98/BIDS_project/wiki/Visualization)
