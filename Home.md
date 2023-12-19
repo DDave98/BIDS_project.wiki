@@ -2,7 +2,8 @@ Welcome to the BIDS_project wiki!\
 
 ## Code
 
-[Config](https://github.com/DDave98/BIDS_project/wiki/Config)\
+[Config](https://github.com/DDave98/BIDS_project/wiki/Config)
+\
 [Create Dates](https://github.com/DDave98/BIDS_project/wiki/Create-Dates)
 
 ## Others
